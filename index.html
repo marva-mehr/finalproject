@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" >
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shoes Store</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <a href="#home"><i class='bx bx-home' ></i>Home</a>
+  <a href="#about"><i class='bx bxs-book'></i>About Us</a>
+  <a href="#gallery"><i class='bx bx-images'></i>Gallery</a>
+  <a href="#contact"><i class='bx bxs-contact' ></i>Contact</a>
+</nav>
+
+<!-- Home Section -->
+<section id="home">
+  <div class="home-content">
+    <h1>Welcome to the online shop of your dream shoes</h1>
+    <h2>You are worthy of everything your mind can imagine.</h2>
+    <div class="btn">
+      <span class="noselect"><a href="https://www.amazon.com/">follow Us</a></span>
+      <div class="mogeng">
+        <i class='bx bxl-telegram bx-tada' style='color:#f8f8f8'></i>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!--about section-->
+<section id="about" class="section about">
+  <h1>About Us</h1>
+
+  <h2>
+   Whatever shoe style or brand you desire, we make it available and deliver it to you. Your trust is all we need.
+  </h2>
+  <h3>
+    Explore the world’s most luxurious brands here and choose your favorite.
+  </h3>
+
+  <div class="video-row">
+    <video src="vid1.mp4" autoplay muted loop onclick="toggleSound(this)"></video>
+    <video src="vid2.mp4" autoplay muted loop onclick="toggleSound(this)"></video>
+    <video src="vid3.mp4" autoplay muted loop onclick="toggleSound(this)"></video>
+  </div>
+</section>
+
+
+<!--gallery section-->
+<section id="gallery" class="section gallery">
+  <h2>Gallery</h2>
+
+  <div class="slider">
+   
+    <button class="arrow arrow-left" onclick="prev()">❮</button>
+
+   
+    <div class="gallery-grid" id="galleryGrid"></div>
+
+   
+    <button class="arrow arrow-right" onclick="next()">❯</button>
+  </div>
+</section>
+<!--contact section-->
+ <section id="contact">
+  <div class="contact-background">
+    <div class="contact-content">
+      <h2>join us for more information</h2>
+      
+      
+      <form>
+        <div>
+          <input type="text" id="fname" name="fname" placeholder="type yuor first name " required minlength="3">
+        </div>
+        <br>
+        <div>
+          <input type="text" id="lname" name="lname" placeholder="type yuor last name " required minlength="3" >
+        </div>
+        <br>
+        <div>
+          <input type="text" id="number" name="number" placeholder="phone " required minlength="10">
+        </div>
+        <br>
+        <div>
+          <input type="text" id="email" name="email" placeholder="example@----.com " required minlength="5">
+        </div>
+        <br>
+        <div>
+          <label for="info"></label>
+          <textarea id="info" placeholder="coment" ></textarea> 
+        </div>
+        <br>
+        <br>
+        <div class="button">
+          <button class="paip white">submit</button>
+        </div> 
+
+        
+      </form>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+<!-- Footer -->
+<footer>
+  <p>Made By Marva Sadat in 2026</p>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
